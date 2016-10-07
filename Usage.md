@@ -66,27 +66,7 @@ Done. Our Register can now be accessed via
 
 ### 3: Getting an object from the Register
 
-After we pulled a Register, we now can pull or fetch all classes accessible from the DataOutputPipe and globally "cache" them inside this Register. For that purpose, let's assume we have the class Foo, looking like this:
-
-```Java
-public class Foo implements RegisterModuleInterface {
-    private int i;
-
-    public Foo() {
-        this.i = 0;
-    }
-
-    public int getI() {
-        return this.i;
-    }
-
-    public void setI(int newI) {
-         this.i = newI;
-    }
-}
-```
-
-Let's expand the main-class, so that we get the Foo-class from our Register.
+After we pulled a Register, we now can pull or fetch all classes accessible from the DataOutputPipe and globally "cache" them inside this Register. For that purpose, we are using the Foo-class, which we defined earlier. Let's expand the main-class, so that we get the Foo-class from our Register.
 
 ```Java
 public class Main {
