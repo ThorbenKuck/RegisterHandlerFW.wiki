@@ -1,4 +1,4 @@
-# The first Step: "including the object"
+# The first step: "including the object"
 
 Before you can use any object from any Register, you have to include them into the DataOutputPipe.
 The basic idea is, that you include classes according to 1 of the 4 following pattern's. Everyone one of these has it's advantage and disadvantage.
