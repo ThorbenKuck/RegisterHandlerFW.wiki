@@ -33,8 +33,9 @@ With the call of ``` DataOutputPipe.loadAnnotatedModules(); ``` we tell the Data
 
 ### 2: Getting a Register
 
-Getting a register is easy as pi. We can make it more complex and more powerful, but we are going easy here.
+Getting a register is easy as pi. We can make it more complex and more powerful, but we are going easy here. If you want to read further, look at [2: Getting a Register](https://github.com/ThorbenKuck/RegisterHandlerFW/wiki/2:-Getting-a-Register)
 Let's expand the main-class
+
 ```Java
 public class Main {
     public static void main(String[] args) {
