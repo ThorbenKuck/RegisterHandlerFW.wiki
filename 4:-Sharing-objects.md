@@ -21,3 +21,5 @@ public class Main {
 ```
 
 The 2nd approach is a bit tricky. Since you could declare it any way you wanted, you would not be type-safe. This comes in handy, if you want to have a certain object appear more than once inside this Register, but you can not be certain, which class hides behind this name. So you might get a ClassCastException.
+
+[__NOTE__]: The first approach is overriding the existing object inside the Register!
