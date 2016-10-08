@@ -1,5 +1,5 @@
 
-# 2: Getting a Register
+# The second step "getting a Register"
 
 If you want to get the full functionality of the RHFW, you have to use Register's. If you were to use the DataOutputPipe directly, you would destroy the purpose of "caching" the used object's and would change the default object, that everyone is using.
 
