@@ -64,7 +64,7 @@ Binding is quit powerful and required to be done using the RegisterHandler. Upon
 
 ## 4: Enhancement's
 
-#### Using registers without saving the instance.
+#### \#1 Using registers without saving the instance.
 
 If you don't want to safe a local instance of a Register, you could access a Register via the RegisterHandler (to get the class Foo from the Register, bound to "our_register") like that:
 
@@ -78,12 +78,14 @@ public class Main {
 
 You could also use the direct RegisterID for that Register, i just went with the legereID here.
 
-#### Using templates with Register's
+#### \#2 Using templates with Register's
 
 A Register is a way to tell the RegisterHandler to do certain things upon creating a new Register. You can automate things like  
 * Adding certain classes to a Register upon instantiation.  
 * Binding a Register to a legerID upon instantiation.  
 
-#### Non-global registers.
+Since an example would be quit long and i am lazy, i recommend to look into the example (__src.main.java.example__). The Main class uses a a class, instance of the __RegisterTemplate__-class (called "TesteTemplate").
 
-If you instantiate a Register local (aka ``` Register register = new Register ```), you would be provided with the whole functionality of a Register. However, this would not be accessible to other procedures. So, if you wanted to share a Register, you would have to provide it as a parameter. This is sort of a "brute-force" way for providing a Register globally.
+#### \#3 Non-global registers.
+
+If you instantiate a Register local (aka ``` Register register = new Register(); ```), you would be provided with the whole functionality of a Register. However, this would not be accessible to other procedures. So, if you wanted to share a Register, you would have to provide it as a parameter. This is sort of a "brute-force" way for providing a Register globally.
