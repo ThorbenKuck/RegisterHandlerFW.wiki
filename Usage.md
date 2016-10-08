@@ -4,7 +4,7 @@ The RegisterHandlerFrameWork is split up into 4 steps. I am providing only one e
 
 ### 1: Including the objects
 
-Before you can use any object, you have to provide it to the DataOutputPipe, so that every Register can access it. There are other ways, which you can find [here](https://github.com/ThorbenKuck/RegisterHandlerFW/wiki/1:-Including-the-object). Let's assume, we have the class Foo, which we want to include. It looks like this:
+Before you can use any object, you have to provide it to the DataOutputPipe, so that every Register can access it. There are other ways, which you can find at [1: Including the object](https://github.com/ThorbenKuck/RegisterHandlerFW/wiki/1:-Including-the-object). Let's assume, we have the class Foo, which we want to include. It looks like this:
 ``` Java
 public class Foo implements RegisterModuleInterface {
     private int i;
