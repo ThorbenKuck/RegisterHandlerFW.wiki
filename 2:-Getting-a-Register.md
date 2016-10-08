@@ -29,7 +29,7 @@ Getting an already existing Register can be accomplished via 2 ID's. The first b
 
 ```Java
 public class Test {
-    public static void test(SRegisterID registerID) {
+    public static void test(RegisterID registerID) {
         Register register;
         // The first approach is using the RegisterID.
         // If you were to use this approach, please not, that the RegisterID for a Register is randomly created!
