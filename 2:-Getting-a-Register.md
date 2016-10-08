@@ -12,10 +12,10 @@ Following, i am throwing some lines of code at you:
 ```Java
 public class Main {
     public static void main(String[] args) {
-        // If we want to directly want to get a new Register, use this
+        // If you want to directly get a new Register, use this
         Register register = RegisterHandler.pullAndGetNewRegister();
-        // If we do not want to get the Register directly, we use this
-        // We end up with the corresponding ID, rather than the Register
+        // If you do not want to get the Register directly, use this
+        // You would end up with the corresponding ID, rather than the Register
         RegisterID ourID = RegisterHandler.pullNewRegister();
     }
 }
